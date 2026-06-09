@@ -7,6 +7,8 @@
 It provides a simple local workflow for selecting media files, running Whisper-based speech recognition, and exporting editable subtitles.
 The current version focuses on Taiwan Mandarin / Traditional Chinese subtitle generation.
 
+![demo](./demo.gif)
+
 ---
 
 ## Version Status
