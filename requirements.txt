@@ -1,0 +1,8 @@
+customtkinter
+openai-whisper
+torch
+torchaudio
+ffmpeg-python
+soundfile
+numpy
+tqdm

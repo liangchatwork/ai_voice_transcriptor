@@ -1,0 +1,79 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Test / coverage cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Runtime outputs
+outputs/*
+!outputs/.gitkeep
+
+# Samples should not be committed
+samples/*
+!samples/README.md
+
+# Temp / cache
+temp/
+.cache/
+models/
+
+# Build outputs
+build/
+dist/
+__pyinstaller/
+
+# Keep PyInstaller spec
+*.spec~
+!AIVoiceTranscriptor.spec
+
+# Logs
+*.log
+
+# Model files
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.onnx
+
+# Media files
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.mp3
+*.wav
+*.m4a
+*.flac
+*.aac
+*.ogg
+
+# Subtitle outputs
+*.srt
+!outputs/.gitkeep
+
+# Secrets / environment files
+.env
+.env.*
+*.key
+*.pem
+*.crt
+*.p12
+*.pfx
